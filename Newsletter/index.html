@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,
+  300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..9
+  00&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,
+  500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+  <link rel="stylesheet" href="./CSS/styles.css">
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="cont">
+      <img class="img" src="./newsletter-sign-up-with-success-message-main/newsletter-sign-up-with-success-message-main/assets/images/illustration-sign-up-mobile.svg" alt="">
+      <img class="rightimg" src="./newsletter-sign-up-with-success-message-main/newsletter-sign-up-with-success-message-main/assets/images/illustration-sign-up-desktop.svg" alt="">
+      
+      <div class="left">
+      <h1 class="tit roboto">Stay updated!</h1>
+
+      <p class="texto roboto">Join 60,000+ product managers receiving monthly updates on:</p>
+
+      <div class="sug">
+        <p class="sug1 roboto"> <img class="imgs" src="./newsletter-sign-up-with-success-message-main/newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt=""> Product discovery and building what matters</p>
+        <p class="sug2 roboto"> <img class="imgs" src="./newsletter-sign-up-with-success-message-main/newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt=""> Measuring to ensure updates are a success</p>
+        <p class="sug3 roboto"> <img class="imgs" src="./newsletter-sign-up-with-success-message-main/newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt=""> And much more!</p>
+      </div>
+
+      <h1 class="tit2 roboto">Email address</h1>
+      
+      <p class="invalid" id="invalid"></p>
+      
+      <input class="input roboto" type="text" id="gmail" placeholder="email@company.com">
+        <br>
+      <button onclick="suscrito()" class="button roboto">Subscribe to monthly newsletter</button>
+    </div>
+  </div>
+  <script src="html/JS/newsletter.js"></script>
+</body>
+</html>

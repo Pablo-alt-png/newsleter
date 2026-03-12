@@ -1,0 +1,157 @@
+:root {
+/************************ COLORS ************************/
+  /************* COLORS PRIMARIS **************/
+  --red: hsl(4, 100%, 67%);
+  /************* COLORS NEUTRALS **************/
+  --blue800: hsl(234, 29%, 20%);
+  --blue700: hsl(235, 18%, 26%);
+  --grey: hsl(0, 0%,58%);
+  --white: hsl(0, 0%, 100%);
+
+}
+
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+}
+
+
+* {
+ margin: 0;
+ padding: 0;
+}
+
+body {
+  width: 375px;
+  margin: auto;
+}
+
+/************************************************************************/
+
+
+.cont {
+  width: 375px;
+  height: 900px;
+}
+
+
+.tit {
+  font-size: 50px;
+  margin: 10px;
+  color: var(--blue800);
+  font-weight: 700;
+}
+
+.texto {
+  font-size: 20px;
+  margin: 10px;
+  color: var(--blue800);
+  font-weight: 400;
+}
+
+.sug {
+  margin: 20px;
+}
+
+.sug1, .sug2, .sug3 {
+  margin: 10px; 
+  color: var(--blue800);
+  font-weight: 400;
+  padding-left: 20px;
+}
+
+
+.tit2 {
+  font-size: 20px;
+  margin: 10px;
+  font-weight: 700;
+  color: var(--blue800);
+}
+
+.input {
+  font-weight: 400;
+  width: 325px;
+  height: 50px;
+  border-radius: 5px; 
+  margin: 23px;
+  padding-left: 10px;
+  font-size: 20px;
+  color: var(--grey);
+}
+
+
+.button {
+  background-color: var(--blue800);
+  color: var(--white);
+  border: none;
+  width: 325px;
+  height: 50px;
+  border-radius: 10px ;
+  font-size: 15px;
+  margin: 23px;
+  font-weight: 700;
+}
+/******************************************************************/
+
+.body2 {
+    background-color: var(--blue700) ;
+}
+
+.cont2 {
+    background-color: var(--white);
+    width: 375px;
+    border-radius:20px;
+    margin: auto;
+}
+.img2 {
+    margin: 20px;
+}
+.tit2 {
+    margin: 20px;
+    font-weight: 700;
+    font-size: 50px;
+}
+.texto2 {
+    margin: 20px;
+    font-weight: 400;
+}
+.button2 {
+    background-color: var(--blue800);
+    color: var(--white);
+    border: none;
+    width: 325px;
+    height: 50px;
+    border-radius: 6px;
+    margin: 20px;
+    font-weight: 400;
+}
+/******************************************************************/
+@media (min-width: 1440px) {
+
+    body {
+        background-color: var(--Blue800);
+    }
+
+    .main-principal {
+        width: 825px;
+        background-color: var(--White);
+        border-radius: 30px;
+        margin-top: 60px;
+        padding: 40px;
+    }
+
+    .cont {
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    .tit {
+        font-size: 48px;
+        padding-bottom: 20px;
+        padding-top: 10px;
+    }
+
+
+
+}
